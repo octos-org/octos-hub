@@ -75,5 +75,27 @@
       "mindmap",
       "video-overview"
     ]
+  },
+  {
+    "name": "docs-driven-workflow",
+    "description": "Documentation-first AI collaboration discipline: declare scope before editing, log changes in CHANGELOG, mark unknowns as TBD, and audit folder structure without silent moves (pure Markdown SKILL.md, no scripts or external services).",
+    "repo": "MNICKZ/docs-driven-workflow",
+    "author": "MNICKZ",
+    "license": "MIT",
+    "skills": [
+      "docs-driven-workflow"
+    ],
+    "requires": [],
+    "provides_tools": false,
+    "source_commit": "de8494f3b9b4c622f29a3dc0e6d8eb9162c7a8db",
+    "reviewed_at": "2026-11-29T14:35:00Z",
+    "binaries": {},
+    "tags": [
+      "workflow",
+      "documentation",
+      "changelog",
+      "agents-md",
+      "read-only"
+    ]
   }
 ]
