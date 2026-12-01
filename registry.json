@@ -75,5 +75,93 @@
       "mindmap",
       "video-overview"
     ]
+  },
+  {
+    "name": "workflow-orchestration",
+    "description": "Disciplined task execution with upfront planning, subagent delegation, lessons tracking, and verification gates before marking work done.",
+    "repo": "vxcozy/workflow-orchestration",
+    "author": "vxcozy",
+    "license": "MIT",
+    "skills": [
+      "workflow-orchestration"
+    ],
+    "requires": [],
+    "provides_tools": false,
+    "source_commit": "547a0a0de6395eebed16f2e86043faf3cfb0863e",
+    "reviewed_at": "2026-12-01T06:03:00Z",
+    "binaries": {},
+    "tags": [
+      "workflow",
+      "planning",
+      "verification",
+      "lessons",
+      "subagents"
+    ]
+  },
+  {
+    "name": "software-design-philosophy",
+    "description": "Software design and code review guide distilled from John Ousterhout's A Philosophy of Software Design: deep modules, complexity red flags, naming, and error design.",
+    "repo": "luoling8192/software-design-philosophy-skill",
+    "author": "luoling8192",
+    "license": "MIT",
+    "skills": [
+      "software-design-philosophy"
+    ],
+    "requires": [],
+    "provides_tools": false,
+    "source_commit": "1a93214d65ea43b9a9f193fcc67ef4ba647a9422",
+    "reviewed_at": "2026-12-01T06:03:00Z",
+    "binaries": {},
+    "tags": [
+      "architecture",
+      "code-review",
+      "design",
+      "refactoring",
+      "complexity"
+    ]
+  },
+  {
+    "name": "bulletproof",
+    "description": "Adaptive multi-stage development workflow covering research, specification, phased TDD implementation, bug verification, impact analysis, and deterministic quality gates.",
+    "repo": "artemiimillier/bulletproof",
+    "author": "artemiimillier",
+    "license": "MIT",
+    "skills": [
+      "bulletproof"
+    ],
+    "requires": [],
+    "provides_tools": false,
+    "source_commit": "49e9c28f317c549de2767c6bbe11848fdfc9587a",
+    "reviewed_at": "2026-12-01T06:03:00Z",
+    "binaries": {},
+    "tags": [
+      "workflow",
+      "tdd",
+      "verification",
+      "spec",
+      "code-review"
+    ]
+  },
+  {
+    "name": "project-architect",
+    "description": "Documentation-first project planning workflow generating interconnected SPECIFICATION, IMPLEMENTATION, TASKS, optional BRANDING, and PROMPT blueprints.",
+    "repo": "ersinkoc/project-architect",
+    "author": "ersinkoc",
+    "license": "MIT",
+    "skills": [
+      "project-architect"
+    ],
+    "requires": [],
+    "provides_tools": false,
+    "source_commit": "220653ca9a0c47f8bf3f0c2cc35f9faf688e4169",
+    "reviewed_at": "2026-12-01T06:03:00Z",
+    "binaries": {},
+    "tags": [
+      "planning",
+      "architecture",
+      "specification",
+      "tasks",
+      "documentation"
+    ]
   }
 ]
