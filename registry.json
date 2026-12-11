@@ -75,5 +75,84 @@
       "mindmap",
       "video-overview"
     ]
+  },
+  {
+    "name": "octos-web-tools",
+    "description": "Standalone MCP server for headless browser automation, web fetch, and web search (extracted from octos tools/browser + research)",
+    "repo": "octos-org/octos-web-tools",
+    "skills": [
+      "web-tools"
+    ],
+    "requires": [
+      "cargo"
+    ],
+    "tags": [
+      "official",
+      "mcp",
+      "browser",
+      "web-fetch",
+      "web-search",
+      "v3-slim"
+    ]
+  },
+  {
+    "name": "octos-office",
+    "description": "Standalone CLI and MCP server for DOCX, XLSX, and PPTX creation, extraction, and OOXML tooling (extracted from octos office + pptx-runtime)",
+    "repo": "octos-org/octos-office",
+    "skills": [
+      "office"
+    ],
+    "requires": [
+      "cargo"
+    ],
+    "tags": [
+      "official",
+      "mcp",
+      "docx",
+      "xlsx",
+      "pptx",
+      "office",
+      "v3-slim"
+    ]
+  },
+  {
+    "name": "octos-voice",
+    "description": "Standalone MCP server for OpenAI-compatible and local TTS / STT speech workflows (extracted from octos-ext-voice + platform-skills/voice)",
+    "repo": "octos-org/octos-voice",
+    "skills": [
+      "voice"
+    ],
+    "requires": [
+      "cargo"
+    ],
+    "tags": [
+      "official",
+      "mcp",
+      "voice",
+      "tts",
+      "stt",
+      "speech",
+      "v3-slim"
+    ]
+  },
+  {
+    "name": "octos-channels",
+    "description": "Standalone IM channel bridge (Telegram, Discord, Feishu, WeCom, Matrix) connecting to octos serve over OUP WebSocket (extracted from octos-bus)",
+    "repo": "octos-org/octos-channels",
+    "skills": [],
+    "requires": [
+      "cargo"
+    ],
+    "tags": [
+      "official",
+      "oup",
+      "im",
+      "telegram",
+      "discord",
+      "feishu",
+      "wecom",
+      "matrix",
+      "v3-slim"
+    ]
   }
 ]
