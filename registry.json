@@ -92,7 +92,7 @@
       "browser",
       "web-fetch",
       "web-search",
-      "v3-slim"
+      "octos-3"
     ]
   },
   {
@@ -112,7 +112,7 @@
       "xlsx",
       "pptx",
       "office",
-      "v3-slim"
+      "octos-3"
     ]
   },
   {
@@ -132,7 +132,7 @@
       "tts",
       "stt",
       "speech",
-      "v3-slim"
+      "octos-3"
     ]
   },
   {
@@ -152,7 +152,7 @@
       "feishu",
       "wecom",
       "matrix",
-      "v3-slim"
+      "octos-3"
     ]
   }
 ]
