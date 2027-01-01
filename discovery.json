@@ -1,9 +1,21 @@
 [
   {
     "kind": "skill",
+    "name": "feishu",
+    "description": "Feishu / Lark OpenAPI MCP workflow for cloud docs (Docx/Wiki), Bitable multi-dimensional tables, Calendar events, Tasks, Contacts, and IM messages via @larksuiteoapi/lark-mcp",
+    "repo": "https://raw.githubusercontent.com/octos-org/octos-hub/7adecfcf001e3d3f1be6bf5b106cdfc665f07127/skills/feishu/SKILL.md",
+    "source_commit": "7adecfcf001e3d3f1be6bf5b106cdfc665f07127",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Markdown skill instructions only (no executable binaries). Works with official @larksuiteoapi/lark-mcp (feishu-mcp).",
+    "review_summary": "Verified Octos 3.0 SKILL.md playbook covering Feishu/Lark Docx/Wiki, Bitable, Calendar, Tasks, Contacts, and IM presets.",
+    "skills": ["feishu"],
+    "tags": ["feishu", "lark", "docs", "wiki", "bitable", "calendar", "im"]
+  },
+  {
+    "kind": "skill",
     "name": "github",
     "description": "GitHub engineering workflow for PRs, issues, code review, Actions CI failure triage, releases, and repo search via gh CLI or GitHub MCP",
-    "repo": "octos-org/octos-hub",
+    "repo": "https://raw.githubusercontent.com/octos-org/octos-hub/ff6e3adf7a0beacfbf4bb642dc1ce08ebee2b778/skills/github/SKILL.md",
     "source_commit": "ff6e3adf7a0beacfbf4bb642dc1ce08ebee2b778",
     "reviewed_at": "2027-01-01",
     "permissions": "Markdown skill instructions only (no executable binaries). Running gh CLI commands requires operator shell approval.",
@@ -58,6 +70,19 @@
       "ur5e"
     ],
     "tags": ["robotics", "dora", "arp", "mcp", "manipulation", "navigation"]
+  },
+  {
+    "kind": "connector",
+    "name": "feishu-mcp",
+    "transport": "http",
+    "url": "http://127.0.0.1:3000/mcp",
+    "description": "Feishu / Lark official OpenAPI MCP Server (@larksuiteoapi/lark-mcp -m streamable) for cloud docs, Wiki, Bitable, Calendar, Tasks, and IM",
+    "repo": "larksuite/lark-openapi-mcp",
+    "source_commit": "21920354ec6e3966b52e89152620c5085e496b55",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Local Streamable HTTP MCP endpoint (127.0.0.1:3000/mcp) backed by official @larksuiteoapi/lark-mcp with App ID/Secret or --oauth user consent.",
+    "review_summary": "Official larksuite/lark-openapi-mcp Streamable HTTP endpoint; supports tenant_access_token and user_access_token (--oauth).",
+    "tags": ["feishu", "lark", "mcp", "docs", "bitable", "calendar", "im"]
   },
   {
     "kind": "connector",
