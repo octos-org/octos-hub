@@ -1,6 +1,42 @@
 [
   {
     "kind": "skill",
+    "name": "google-workspace",
+    "description": "Google Workspace (Gmail, Calendar, Drive, Docs, Sheets, Slides, Tasks, Contacts) workflow via official @googleworkspace/gwscli / gws or google-workspace-mcp",
+    "repo": "https://raw.githubusercontent.com/octos-org/octos-hub/f8a470f393be313e9e0622f7701407a6f049a8a5/skills/google-workspace/SKILL.md",
+    "source_commit": "f8a470f393be313e9e0622f7701407a6f049a8a5",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Markdown skill instructions only (no executable binaries). Works with @googleworkspace/gwscli or google-workspace-mcp using user Google OAuth.",
+    "review_summary": "Verified Octos 3.0 SKILL.md playbook with draft-first Gmail and confirmation guardrails for Calendar/Drive.",
+    "skills": ["google-workspace"],
+    "tags": ["google", "gmail", "calendar", "drive", "docs", "sheets"]
+  },
+  {
+    "kind": "skill",
+    "name": "youtube",
+    "description": "YouTube workflow for video search, transcripts/subtitles, channel & playlist metadata, and analytics via youtube-mcp-server or yt-dlp",
+    "repo": "https://raw.githubusercontent.com/octos-org/octos-hub/f8a470f393be313e9e0622f7701407a6f049a8a5/skills/youtube/SKILL.md",
+    "source_commit": "f8a470f393be313e9e0622f7701407a6f049a8a5",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Markdown skill instructions only (no executable binaries). Uses YouTube Data API v3 MCP or local yt-dlp.",
+    "review_summary": "Verified Octos 3.0 SKILL.md playbook for YouTube transcripts, chaptered summaries, and channel search.",
+    "skills": ["youtube"],
+    "tags": ["youtube", "video", "transcripts", "google", "media"]
+  },
+  {
+    "kind": "skill",
+    "name": "medium",
+    "description": "Medium workflow for reading author/publication RSS feeds, researching articles, and creating Markdown drafts via medium-mcp-server",
+    "repo": "https://raw.githubusercontent.com/octos-org/octos-hub/f8a470f393be313e9e0622f7701407a6f049a8a5/skills/medium/SKILL.md",
+    "source_commit": "f8a470f393be313e9e0622f7701407a6f049a8a5",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Markdown skill instructions only (no executable binaries). Reads public RSS feeds or publishes drafts via Medium MCP.",
+    "review_summary": "Verified Octos 3.0 SKILL.md playbook with draft-only default and RSS feed workflow for Medium.",
+    "skills": ["medium"],
+    "tags": ["medium", "blog", "writing", "publishing", "rss"]
+  },
+  {
+    "kind": "skill",
     "name": "wecom",
     "description": "Enterprise WeChat (WeCom / 企业微信) workflow via official @wecom/cli for messages, mail, docs, sheets, smartsheets, smartpages, slides, calendar, meetings, todos, WeDrive disk, and contacts",
     "repo": "https://raw.githubusercontent.com/octos-org/octos-hub/22f26edfd2d8defa94b8a81a9642e6051b676952/skills/wecom/SKILL.md",
