@@ -1,0 +1,41 @@
+[
+  {
+    "kind": "skill",
+    "name": "octos-robot-skills",
+    "description": "Drop-in robot skills for Dora 1.0/1.1 & ARP SDK (hunter-se, tracer-mini, rebot-b601-rs, so-arm101, so101, ur5e, unitree-g1, ros2-tb3)",
+    "repo": "octos-org/octos-robot-skills",
+    "source_commit": "11ad176380ebd2a343d9dd36f2e1f953d84be295",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Installs markdown skill playbooks (skills/<robot>/SKILL.md). Running robot commands requires local Dora/ARP host tooling and explicit operator approval.",
+    "review_summary": "Verified Octos 3.0 multi-skill layout (skills/*/SKILL.md); hunter-se, tracer-mini, and rebot-b601-rs target dorobot-org/arp-sdk robot-exec/2 MCP.",
+    "skills": [
+      "hunter-se",
+      "nav-base",
+      "rebot",
+      "rebot-b601-rs",
+      "ros2-tb3",
+      "ros2-tb3-nav",
+      "so-arm101",
+      "so101",
+      "so101-calibration",
+      "so101-localization",
+      "tracer-mini",
+      "unitree-g1",
+      "ur5e"
+    ],
+    "tags": ["robotics", "dora", "arp", "mcp", "manipulation", "navigation"]
+  },
+  {
+    "kind": "connector",
+    "name": "arp-robot-gateway",
+    "transport": "http",
+    "url": "http://127.0.0.1:8765/mcp/",
+    "description": "Local Agentic Robot Protocol (ARP) SDK Streamable HTTP MCP adapter exposing robot_v2_* tools over dora-nav and dora-moveit",
+    "repo": "dorobot-org/arp-sdk",
+    "source_commit": "c9748140a17b4b03cd36ec5200699cba2e1ed5d6",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Loopback HTTP MCP endpoint (127.0.0.1:8765) requiring Bearer token (ARP_MCP_TOKEN), fail-closed stop domains, and session leases.",
+    "review_summary": "Audited ARP SDK mcp-adapter (robot-exec/2). Connects Octos directly to local Dora/ARP robot control planes without custom binary plugins.",
+    "tags": ["robotics", "arp", "mcp", "dora", "http"]
+  }
+]
