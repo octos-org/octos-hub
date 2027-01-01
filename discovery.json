@@ -1,6 +1,30 @@
 [
   {
     "kind": "skill",
+    "name": "wecom",
+    "description": "Enterprise WeChat (WeCom / 企业微信) workflow via official @wecom/cli for messages, mail, docs, sheets, smartsheets, smartpages, slides, calendar, meetings, todos, WeDrive disk, and contacts",
+    "repo": "https://raw.githubusercontent.com/octos-org/octos-hub/22f26edfd2d8defa94b8a81a9642e6051b676952/skills/wecom/SKILL.md",
+    "source_commit": "22f26edfd2d8defa94b8a81a9642e6051b676952",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Markdown skill instructions only (no executable binaries). Uses official @wecom/cli with QR-code auth (wecom-cli auth init).",
+    "review_summary": "Verified Octos 3.0 SKILL.md playbook covering all 16 official @wecom/cli subcommands (messages, mail, docs, smartsheets, meetings, calendar, disk, contacts).",
+    "skills": ["wecom"],
+    "tags": ["wecom", "wechat", "mail", "docs", "calendar", "meeting", "im"]
+  },
+  {
+    "kind": "skill",
+    "name": "wechat-mp",
+    "description": "WeChat Official Account (微信公众号) MCP workflow for drafts, article publishing, media assets, followers & tags, comments, messaging, and analytics via wechat-official-account-mcp",
+    "repo": "https://raw.githubusercontent.com/octos-org/octos-hub/22f26edfd2d8defa94b8a81a9642e6051b676952/skills/wechat-mp/SKILL.md",
+    "source_commit": "22f26edfd2d8defa94b8a81a9642e6051b676952",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Markdown skill instructions only (no executable binaries). Works with wechat-official-account-mcp (wechat-mp-mcp) using MP AppID/AppSecret.",
+    "review_summary": "Verified Octos 3.0 SKILL.md playbook with draft-first and publish-confirmation guardrails for wechat-official-account-mcp (14 tools, 101 actions).",
+    "skills": ["wechat-mp"],
+    "tags": ["wechat", "wechat-mp", "publishing", "content", "media", "analytics"]
+  },
+  {
+    "kind": "skill",
     "name": "feishu",
     "description": "Feishu / Lark OpenAPI MCP workflow for cloud docs (Docx/Wiki), Bitable multi-dimensional tables, Calendar events, Tasks, Contacts, and IM messages via @larksuiteoapi/lark-mcp",
     "repo": "https://raw.githubusercontent.com/octos-org/octos-hub/7adecfcf001e3d3f1be6bf5b106cdfc665f07127/skills/feishu/SKILL.md",
@@ -70,6 +94,19 @@
       "ur5e"
     ],
     "tags": ["robotics", "dora", "arp", "mcp", "manipulation", "navigation"]
+  },
+  {
+    "kind": "connector",
+    "name": "wechat-mp-mcp",
+    "transport": "http",
+    "url": "http://127.0.0.1:3001/mcp",
+    "description": "WeChat Official Account (微信公众号) MCP Server (wechat-official-account-mcp -m http) with 14 read/write-separated tools covering 101 actions (drafts, publish, media, followers, comments, analytics)",
+    "repo": "xwang152-jack/wechat-official-account-mcp",
+    "source_commit": "ea3951532c68d7cef7c4041822b2ef2025fb210d",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Local Streamable HTTP MCP endpoint (127.0.0.1:3001/mcp) requiring WeChat MP AppID/AppSecret, IP whitelist, and Bearer token (MCP_HTTP_TOKEN).",
+    "review_summary": "Audited wechat-official-account-mcp v3.1.0 Streamable HTTP endpoint with read/write tool separation (also supports stdio via octos mcp add).",
+    "tags": ["wechat", "wechat-mp", "mcp", "publishing", "media", "analytics"]
   },
   {
     "kind": "connector",
