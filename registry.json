@@ -1,9 +1,21 @@
 [
   {
     "kind": "skill",
+    "name": "feishu",
+    "description": "Feishu / Lark OpenAPI MCP workflow for cloud docs (Docx/Wiki), Bitable multi-dimensional tables, Calendar events, Tasks, Contacts, and IM messages via @larksuiteoapi/lark-mcp",
+    "repo": "https://raw.githubusercontent.com/octos-org/octos-hub/7adecfcf001e3d3f1be6bf5b106cdfc665f07127/skills/feishu/SKILL.md",
+    "source_commit": "7adecfcf001e3d3f1be6bf5b106cdfc665f07127",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Markdown skill instructions only (no executable binaries). Works with official @larksuiteoapi/lark-mcp (feishu-mcp).",
+    "review_summary": "Verified Octos 3.0 SKILL.md playbook covering Feishu/Lark Docx/Wiki, Bitable, Calendar, Tasks, Contacts, and IM presets.",
+    "skills": ["feishu"],
+    "tags": ["feishu", "lark", "docs", "wiki", "bitable", "calendar", "im"]
+  },
+  {
+    "kind": "skill",
     "name": "github",
     "description": "GitHub engineering workflow for PRs, issues, code review, Actions CI failure triage, releases, and repo search via gh CLI or GitHub MCP",
-    "repo": "octos-org/octos-hub",
+    "repo": "https://raw.githubusercontent.com/octos-org/octos-hub/ff6e3adf7a0beacfbf4bb642dc1ce08ebee2b778/skills/github/SKILL.md",
     "source_commit": "ff6e3adf7a0beacfbf4bb642dc1ce08ebee2b778",
     "reviewed_at": "2027-01-01",
     "permissions": "Markdown skill instructions only (no executable binaries). Running gh CLI commands requires operator shell approval.",
