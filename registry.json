@@ -1,6 +1,40 @@
 [
   {
     "kind": "skill",
+    "name": "github",
+    "description": "GitHub engineering workflow for PRs, issues, code review, Actions CI failure triage, releases, and repo search via gh CLI or GitHub MCP",
+    "repo": "octos-org/octos-hub",
+    "source_commit": "ff6e3adf7a0beacfbf4bb642dc1ce08ebee2b778",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Markdown skill instructions only (no executable binaries). Running gh CLI commands requires operator shell approval.",
+    "review_summary": "Verified Octos 3.0 SKILL.md playbook covering PRs, merge queues, Actions CI failure logs, issues, releases, and secret/branch safety rules.",
+    "skills": ["github"],
+    "tags": ["github", "git", "pr", "ci", "actions", "code-review"]
+  },
+  {
+    "kind": "skill",
+    "name": "vercel-agent-skills",
+    "description": "Vercel's official Agent Skills suite: React best practices, composition patterns, React Native, view transitions, web design & writing guidelines, and Vercel deployment",
+    "repo": "vercel-labs/agent-skills",
+    "source_commit": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+    "reviewed_at": "2027-01-01",
+    "permissions": "Markdown skill playbooks (skills/*/SKILL.md) with zero conflicting names against Octos built-in or official extension skills.",
+    "review_summary": "Verified official vercel-labs/agent-skills layout (9 skills under skills/*/SKILL.md).",
+    "skills": [
+      "composition-patterns",
+      "deploy-to-vercel",
+      "react-best-practices",
+      "react-native-skills",
+      "react-view-transitions",
+      "vercel-cli-with-tokens",
+      "vercel-optimize",
+      "web-design-guidelines",
+      "writing-guidelines"
+    ],
+    "tags": ["react", "frontend", "web", "vercel", "design", "react-native"]
+  },
+  {
+    "kind": "skill",
     "name": "octos-robot-skills",
     "description": "Drop-in robot skills for Dora 1.0/1.1 & ARP SDK (hunter-se, tracer-mini, rebot-b601-rs, so-arm101, so101, ur5e, unitree-g1, ros2-tb3)",
     "repo": "octos-org/octos-robot-skills",
